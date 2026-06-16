@@ -1,0 +1,11 @@
+import { getCertificateUrl } from "@/lib/esemneaza";
+import { handle } from "@/lib/apiResponse";
+
+// GET /api/requests/[id]/certificate-url — certificate download URL (valid 15 min).
+export async function GET(
+  _req: Request,
+  { params }: { params: Promise<{ id: string }> },
+) {
+  const { id } = await params;
+  return handle(() => getCertificateUrl(id));
+}

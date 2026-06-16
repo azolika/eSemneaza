@@ -1,0 +1,69 @@
+@tailwind utilities;
+
+/* AdminLTE/Bootstrap are loaded via CDN in the root layout and drive the look.
+   Tailwind utilities remain available for small tweaks (preflight is disabled). */
+
+/* ===== CTS color theme (approximated from the current app) ===== */
+:root {
+  --cts-teal: #15796b;
+  --cts-teal-dark: #0e6655;
+  --cts-green: #28a745;
+}
+
+/* Teal top navbar with light text */
+.cts-navbar {
+  background-color: var(--cts-teal) !important;
+  border-bottom: 1px solid var(--cts-teal-dark);
+}
+.cts-navbar .nav-link,
+.cts-navbar .navbar-nav .nav-link {
+  color: #eafdf7 !important;
+}
+.cts-navbar .nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Brand block matches the navbar */
+.brand-link {
+  background-color: var(--cts-teal-dark) !important;
+}
+.brand-link .brand-text {
+  color: #ffffff !important;
+}
+
+/* Teal accents for primary actions and active menu items */
+.btn-primary {
+  background-color: var(--cts-teal) !important;
+  border-color: var(--cts-teal-dark) !important;
+}
+.btn-outline-primary {
+  color: var(--cts-teal) !important;
+  border-color: var(--cts-teal) !important;
+}
+.btn-outline-primary:hover {
+  background-color: var(--cts-teal) !important;
+  color: #fff !important;
+}
+.nav-sidebar .nav-link.active {
+  background-color: var(--cts-teal) !important;
+  color: #fff !important;
+}
+a {
+  color: var(--cts-teal);
+}
+
+/* Extra-small buttons (Bootstrap 4 dropped btn-xs). */
+.btn-xs {
+  padding: 0.15rem 0.4rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  border-radius: 0.2rem;
+}
+
+/* React-controlled modal backdrop helper. */
+.modal-open-backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  inset: 0;
+  z-index: 1040;
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://esemneaza.stoplight.io/docs/endpoints/2k413ncclo5vd-api-endpoints\")",
+      "Bash(curl -s \"https://esemneaza.stoplight.io/docs/endpoints/2k413ncclo5vd-api-endpoints\" -o /tmp/sl.html)",
+      "Bash(curl -s https://api.stoplight.io/projects/18203562583/table-of-contents)"
+    ]
+  }
+}
